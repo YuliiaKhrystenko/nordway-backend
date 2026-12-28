@@ -1,0 +1,386 @@
+[
+  {
+    "id": "mock-omega-3-cardio",
+    "slug": "omega-3-cardio",
+    "line": "cardio",
+    "name": "Omega-3 Cardio",
+    "dosage": "1000 мг · 300 EPA / 200 DHA",
+    "shortDescription": "Преміальна формула для здоров'я серця! Містить риб'ячий жир Омега-3 у тригліцеридній формі з високим вмістом ЕПК та ДГК, які є важливими нутрієнтами для організму. Формула також включає вітаміни B6, B12, A, E, D та фолієву кислоту, що беруть участь у підтримці нормального функціонування нервової, імунної та серцево-судинної систем.",
+    "fullDescription": "Високоякісна дієтична добавка, розроблена для підтримки здоров'я серцево-судинної системи. Містить риб'ячий жир Омега-3 у тригліцеридній формі з високою концентрацією ейкозапентаєнової (ЕПК) та докозагексаєнової (ДГК) кислот — важливих Омега-3 жирних кислот, що беруть участь у підтримці нормального функціонування серця та когнітивних функцій мозку.\n\nДо складу входять вітаміни B6, B12, A, E, D та фолієва кислота, які беруть участь у різних фізіологічних процесах організму та сприяють підтримці нормального функціонування нервової, імунної та серцево-судинної систем.",
+    "image": "bottle-cardio-90.png",
+    "imageAlt": "Nordway Omega-3 Cardio",
+    "images": {
+      "30": "bottle-cardio-30.png",
+      "90": "bottle-cardio-90.png"
+    },
+    "packs": [
+      30,
+      90
+    ],
+    "packagingOptions": [
+      {
+        "capsules": 30,
+        "image": "bottle-cardio-30.png",
+        "imageAlt": "Nordway Omega-3 Cardio 30 capsules",
+        "sortOrder": 0,
+        "isActive": true,
+        "externalPurchaseUrl": "https://multivitamin.com.ua/brand/nordway"
+      },
+      {
+        "capsules": 90,
+        "image": "bottle-cardio-90.png",
+        "imageAlt": "Nordway Omega-3 Cardio 90 capsules",
+        "sortOrder": 1,
+        "isActive": true,
+        "externalPurchaseUrl": "https://multivitamin.com.ua/brand/nordway"
+      }
+    ],
+    "composition": [
+      {
+        "label": "Риб'ячий жир",
+        "amount": "1000 мг",
+        "sortOrder": 0
+      },
+      {
+        "label": "Омега-3 жирні кислоти",
+        "amount": "600 мг",
+        "sortOrder": 1
+      },
+      {
+        "label": "Ейкозапентаєнова кислота (ЕПК)",
+        "amount": "300 мг",
+        "sortOrder": 2
+      },
+      {
+        "label": "Докозагексаєнова кислота (ДГК)",
+        "amount": "200 мг",
+        "sortOrder": 3
+      },
+      {
+        "label": "Вітамін Е",
+        "amount": "10 мг",
+        "sortOrder": 4
+      },
+      {
+        "label": "Вітамін B-6",
+        "amount": "300 мкг",
+        "sortOrder": 5
+      },
+      {
+        "label": "Вітамін А",
+        "amount": "250 мкг",
+        "sortOrder": 6
+      },
+      {
+        "label": "Вітамін D",
+        "amount": "10 мкг",
+        "sortOrder": 7
+      },
+      {
+        "label": "Вітамін B-12",
+        "amount": "3 мкг",
+        "sortOrder": 8
+      }
+    ],
+    "benefits": [
+      "Вироблено в Норвегії",
+      "Тригліцеридна форма Омега-3",
+      "Комплекс збагачено вітамінами",
+      "Висока концентрація ЕПК і ДГК"
+    ],
+    "badges": [
+      "🇳🇴 Norway",
+      "GOED"
+    ],
+    "buyUrl": "https://multivitamin.com.ua/brand/nordway",
+    "sortOrder": 0,
+    "isFeatured": true,
+    "featuredOrder": 0,
+    "seoTitle": "Omega-3 Cardio",
+    "seoDescription": "Преміальна формула для здоров'я серця! Містить риб'ячий жир Омега-3 у тригліцеридній формі з високим вмістом ЕПК та ДГК, які є важливими нутрієнтами для організму. Формула також включає вітаміни B6, B12, A, E, D та фолієву кислоту, що беруть участь у підтримці нормального функціонування нервової, імунної та серцево-судинної систем.",
+    "locale": "uk"
+  },
+  {
+    "id": "mock-omega-3-daily",
+    "slug": "omega-3-daily",
+    "line": "daily",
+    "name": "Omega-3 Daily",
+    "dosage": "1000 мг · 180 EPA / 120 DHA",
+    "shortDescription": "Ідеальний вибір для щоденної підтримки здоров'я! Містить риб'ячий жир у тригліцеридній формі, вітаміни A, E та D, які доповнюють дію омега-3 жирних кислот і сприяють підтримці нормального функціонування організму.",
+    "fullDescription": "Збалансована щоденна Омега-3 для всієї родини. Комплекс NORDWAY OMEGA-3 DAILY 1000 мг поєднує чистий риб'ячий жир у тригліцеридній формі з вітамінами A, D і E для щоденного доповнення раціону.\n\nЕПК і ДГК сприяють підтримці нормальної роботи серця.\n\nВітаміни A, D і E беруть участь у підтримці нормального функціонування імунної системи, зору та захисті клітин від оксидативного стресу.",
+    "image": "bottle-daily-90.png",
+    "imageAlt": "Nordway Omega-3 Daily",
+    "images": {
+      "30": "bottle-daily-30.png",
+      "90": "bottle-daily-90.png"
+    },
+    "packs": [
+      30,
+      90
+    ],
+    "packagingOptions": [
+      {
+        "capsules": 30,
+        "image": "bottle-daily-30.png",
+        "imageAlt": "Nordway Omega-3 Daily 30 capsules",
+        "sortOrder": 0,
+        "isActive": true,
+        "externalPurchaseUrl": "https://multivitamin.com.ua/brand/nordway"
+      },
+      {
+        "capsules": 90,
+        "image": "bottle-daily-90.png",
+        "imageAlt": "Nordway Omega-3 Daily 90 capsules",
+        "sortOrder": 1,
+        "isActive": true,
+        "externalPurchaseUrl": "https://multivitamin.com.ua/brand/nordway"
+      }
+    ],
+    "composition": [
+      {
+        "label": "Риб'ячий жир",
+        "amount": "1000 мг",
+        "sortOrder": 0
+      },
+      {
+        "label": "Омега-3 жирні кислоти",
+        "amount": "330 мг",
+        "sortOrder": 1
+      },
+      {
+        "label": "Ейкозапентаєнова кислота (ЕПК)",
+        "amount": "180 мг",
+        "sortOrder": 2
+      },
+      {
+        "label": "Докозагексаєнова кислота (ДГК)",
+        "amount": "120 мг",
+        "sortOrder": 3
+      },
+      {
+        "label": "Вітамін Е",
+        "amount": "10 мг",
+        "sortOrder": 4
+      },
+      {
+        "label": "Вітамін А",
+        "amount": "250 мкг",
+        "sortOrder": 5
+      },
+      {
+        "label": "Вітамін D",
+        "amount": "10 мкг",
+        "sortOrder": 6
+      }
+    ],
+    "benefits": [
+      "Вироблено в Норвегії",
+      "Тригліцеридна форма Омега-3",
+      "Збалансований склад",
+      "Чистий продукт"
+    ],
+    "badges": [
+      "🇳🇴 Norway",
+      "GOED"
+    ],
+    "buyUrl": "https://multivitamin.com.ua/brand/nordway",
+    "sortOrder": 1,
+    "isFeatured": true,
+    "featuredOrder": 1,
+    "seoTitle": "Omega-3 Daily",
+    "seoDescription": "Ідеальний вибір для щоденної підтримки здоров'я! Містить риб'ячий жир у тригліцеридній формі, вітаміни A, E та D, які доповнюють дію омега-3 жирних кислот і сприяють підтримці нормального функціонування організму.",
+    "locale": "uk"
+  },
+  {
+    "id": "mock-omega-3-cardio",
+    "slug": "omega-3-cardio",
+    "line": "cardio",
+    "name": "Omega-3 Cardio",
+    "dosage": "1000 мг · 300 EPA / 200 DHA",
+    "shortDescription": "A premium formula for heart health! Contains Omega-3 fish oil in triglyceride form with a high content of EPA and DHA — essential nutrients for the body. The formula also includes vitamins B6, B12, A, E, D and folic acid, which support the normal function of the nervous, immune and cardiovascular systems.",
+    "fullDescription": "A premium dietary supplement developed to support cardiovascular health. Contains fish oil Omega-3 in triglyceride form with high concentrations of eicosapentaenoic (EPA) and docosahexaenoic (DHA) acids — key Omega-3 fatty acids that support the normal function of the heart and cognitive brain function.\n\nThe formula includes vitamins B6, B12, A, E, D and folic acid, which participate in various physiological processes and support the normal function of the nervous, immune and cardiovascular systems.",
+    "image": "bottle-cardio-90.png",
+    "imageAlt": "Nordway Omega-3 Cardio",
+    "images": {
+      "30": "bottle-cardio-30.png",
+      "90": "bottle-cardio-90.png"
+    },
+    "packs": [
+      30,
+      90
+    ],
+    "packagingOptions": [
+      {
+        "capsules": 30,
+        "image": "bottle-cardio-30.png",
+        "imageAlt": "Nordway Omega-3 Cardio 30 capsules",
+        "sortOrder": 0,
+        "isActive": true,
+        "externalPurchaseUrl": "https://multivitamin.com.ua/brand/nordway"
+      },
+      {
+        "capsules": 90,
+        "image": "bottle-cardio-90.png",
+        "imageAlt": "Nordway Omega-3 Cardio 90 capsules",
+        "sortOrder": 1,
+        "isActive": true,
+        "externalPurchaseUrl": "https://multivitamin.com.ua/brand/nordway"
+      }
+    ],
+    "composition": [
+      {
+        "label": "Fish oil",
+        "amount": "1000 мг",
+        "sortOrder": 0
+      },
+      {
+        "label": "Omega-3 fatty acids",
+        "amount": "600 мг",
+        "sortOrder": 1
+      },
+      {
+        "label": "Eicosapentaenoic acid (EPA)",
+        "amount": "300 мг",
+        "sortOrder": 2
+      },
+      {
+        "label": "Docosahexaenoic acid (DHA)",
+        "amount": "200 мг",
+        "sortOrder": 3
+      },
+      {
+        "label": "Vitamin E",
+        "amount": "10 мг",
+        "sortOrder": 4
+      },
+      {
+        "label": "Vitamin B-6",
+        "amount": "300 мкг",
+        "sortOrder": 5
+      },
+      {
+        "label": "Vitamin A",
+        "amount": "250 мкг",
+        "sortOrder": 6
+      },
+      {
+        "label": "Vitamin D",
+        "amount": "10 мкг",
+        "sortOrder": 7
+      },
+      {
+        "label": "Vitamin B-12",
+        "amount": "3 мкг",
+        "sortOrder": 8
+      }
+    ],
+    "benefits": [
+      "Made in Norway",
+      "Triglyceride Omega-3 form",
+      "Enriched with vitamins",
+      "High concentration of EPA and DHA"
+    ],
+    "badges": [
+      "🇳🇴 Norway",
+      "GOED"
+    ],
+    "buyUrl": "https://multivitamin.com.ua/brand/nordway",
+    "sortOrder": 0,
+    "isFeatured": true,
+    "featuredOrder": 0,
+    "seoTitle": "Omega-3 Cardio",
+    "seoDescription": "A premium formula for heart health! Contains Omega-3 fish oil in triglyceride form with a high content of EPA and DHA — essential nutrients for the body. The formula also includes vitamins B6, B12, A, E, D and folic acid, which support the normal function of the nervous, immune and cardiovascular systems.",
+    "locale": "en"
+  },
+  {
+    "id": "mock-omega-3-daily",
+    "slug": "omega-3-daily",
+    "line": "daily",
+    "name": "Omega-3 Daily",
+    "dosage": "1000 мг · 180 EPA / 120 DHA",
+    "shortDescription": "The perfect choice for daily health support. Contains fish oil in triglyceride form and vitamins A, E and D that complement the action of omega-3 fatty acids and support the normal function of the body.",
+    "fullDescription": "A balanced daily Omega-3 for the whole family. NORDWAY OMEGA-3 DAILY 1000 mg combines pure triglyceride-form fish oil with vitamins A, D and E for daily nutritional support.\n\nEPA and DHA support normal heart function.\n\nVitamins A, D and E support normal immune function, vision, and protect cells from oxidative stress.",
+    "image": "bottle-daily-90.png",
+    "imageAlt": "Nordway Omega-3 Daily",
+    "images": {
+      "30": "bottle-daily-30.png",
+      "90": "bottle-daily-90.png"
+    },
+    "packs": [
+      30,
+      90
+    ],
+    "packagingOptions": [
+      {
+        "capsules": 30,
+        "image": "bottle-daily-30.png",
+        "imageAlt": "Nordway Omega-3 Daily 30 capsules",
+        "sortOrder": 0,
+        "isActive": true,
+        "externalPurchaseUrl": "https://multivitamin.com.ua/brand/nordway"
+      },
+      {
+        "capsules": 90,
+        "image": "bottle-daily-90.png",
+        "imageAlt": "Nordway Omega-3 Daily 90 capsules",
+        "sortOrder": 1,
+        "isActive": true,
+        "externalPurchaseUrl": "https://multivitamin.com.ua/brand/nordway"
+      }
+    ],
+    "composition": [
+      {
+        "label": "Fish oil",
+        "amount": "1000 мг",
+        "sortOrder": 0
+      },
+      {
+        "label": "Omega-3 fatty acids",
+        "amount": "330 мг",
+        "sortOrder": 1
+      },
+      {
+        "label": "Eicosapentaenoic acid (EPA)",
+        "amount": "180 мг",
+        "sortOrder": 2
+      },
+      {
+        "label": "Docosahexaenoic acid (DHA)",
+        "amount": "120 мг",
+        "sortOrder": 3
+      },
+      {
+        "label": "Vitamin E",
+        "amount": "10 мг",
+        "sortOrder": 4
+      },
+      {
+        "label": "Vitamin A",
+        "amount": "250 мкг",
+        "sortOrder": 5
+      },
+      {
+        "label": "Vitamin D",
+        "amount": "10 мкг",
+        "sortOrder": 6
+      }
+    ],
+    "benefits": [
+      "Made in Norway",
+      "Triglyceride Omega-3 form",
+      "Balanced formula",
+      "Pure product"
+    ],
+    "badges": [
+      "🇳🇴 Norway",
+      "GOED"
+    ],
+    "buyUrl": "https://multivitamin.com.ua/brand/nordway",
+    "sortOrder": 1,
+    "isFeatured": true,
+    "featuredOrder": 1,
+    "seoTitle": "Omega-3 Daily",
+    "seoDescription": "The perfect choice for daily health support. Contains fish oil in triglyceride form and vitamins A, E and D that complement the action of omega-3 fatty acids and support the normal function of the body.",
+    "locale": "en"
+  }
+]

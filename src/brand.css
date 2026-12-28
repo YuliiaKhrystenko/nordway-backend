@@ -1,0 +1,121 @@
+/* Shared with the Nordway storefront palette in omega-nordic-glow/src/styles.css. */
+@font-face {
+  font-family: "Cormorant Garamond";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("./studio/fonts/cormorant-garamond-latin-500-normal.woff2")
+    format("woff2");
+}
+@font-face {
+  font-family: "Cormorant Garamond";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("./studio/fonts/cormorant-garamond-latin-600-normal.woff2")
+    format("woff2");
+}
+:root {
+  --nw-gold: oklch(0.78 0.105 80);
+  --nw-gold-light: oklch(0.86 0.085 85);
+  --nw-gold-dark: oklch(0.62 0.1 75);
+  --nw-background: oklch(0.18 0.035 250);
+  --nw-surface: oklch(0.22 0.04 250);
+  --nw-deep: oklch(0.12 0.03 250);
+  --nw-raised: oklch(0.26 0.04 250);
+  --nw-text: oklch(0.97 0.005 90);
+  --nw-muted: oklch(0.75 0.025 240);
+  --nw-border: oklch(0.78 0.105 80 / 18%);
+  --nw-input-border: oklch(0.78 0.105 80 / 22%);
+  --nw-gold-wash: oklch(0.78 0.105 80 / 9%);
+  --nw-gold-soft: oklch(0.78 0.105 80 / 15%);
+  --nw-shadow: oklch(0.08 0.02 250 / 30%);
+  --nw-cardio: oklch(0.55 0.21 25);
+  --nw-daily: oklch(0.58 0.13 250);
+  --nw-success: oklch(0.81 0.09 155);
+  --nw-success-wash: oklch(0.7 0.1 155 / 10%);
+  --nw-error: oklch(0.79 0.12 25);
+  --nw-error-wash: oklch(0.55 0.21 25 / 13%);
+  --nw-font-display: "Cormorant Garamond", "Manrope", serif;
+  --nw-font-ui: "Manrope", "Inter", system-ui, sans-serif;
+  --nw-font-body: "Inter", system-ui, sans-serif;
+  color-scheme: dark;
+}
+body {
+  margin: 0;
+  background: var(--nw-background);
+}
+.nw-studio,
+.nw-signin {
+  color-scheme: dark;
+}
+.nw-studio ::selection,
+.nw-signin ::selection {
+  background: var(--nw-gold);
+  color: var(--nw-deep);
+}
+.nw-wordmark {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 9px;
+  min-width: 0;
+}
+.nw-wordmark img {
+  display: block;
+  width: 169px;
+  height: auto;
+}
+.nw-wordmark > small {
+  font: 500 9px/1.5 var(--nw-font-ui);
+  letter-spacing: 2.1px;
+  color: var(--nw-gold-light);
+  opacity: 0.8;
+}
+.nw-login-brand .nw-wordmark img {
+  width: 210px;
+}
+
+/* Preserve the storefront typography for Ukrainian content as well. */
+@font-face {
+  font-family: "Cormorant Garamond";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("./studio/fonts/cormorant-garamond-cyrillic-500-normal.woff2")
+    format("woff2");
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: "Cormorant Garamond";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("./studio/fonts/cormorant-garamond-cyrillic-600-normal.woff2")
+    format("woff2");
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("./studio/fonts/inter-cyrillic-400-normal.woff2") format("woff2");
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("./studio/fonts/inter-cyrillic-500-normal.woff2") format("woff2");
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("./studio/fonts/inter-cyrillic-600-normal.woff2") format("woff2");
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
